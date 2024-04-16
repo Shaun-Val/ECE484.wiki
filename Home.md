@@ -11,9 +11,7 @@ Arduino Uno Wires
 
 ### Set up/Wiring 
 
-![IMG_5123](https://github.com/Shaun-Val/ECE484/assets/94477032/22cc371f-4174-47fb-897d-f6e7421789fd)
-
-
+<img width="820" alt="Untitled" src="https://github.com/Shaun-Val/ECE484/assets/94477032/4bb7c456-864d-4d51-a2bd-6b11087f1987">
 
 ### Youtube Video 
 [YouTube Demo ](https://youtube.com/shorts/Sa0rjfMLMl0?feature=share)
